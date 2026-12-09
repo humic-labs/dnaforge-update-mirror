@@ -1,8 +1,10 @@
-version: 0.10.1
+version: 0.10.2
 files:
-  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe
-    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==
-    size: 428152160
-path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe
-sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==
-releaseDate: 2026-12-08T20:11:10.676Z
+  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe
+    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==
+    size: 428157424
+path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe
+sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==
+releaseDate: 2026-12-09T17:47:58.065Z
+stagingPercentage: 0
+dnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa

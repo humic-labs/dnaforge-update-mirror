@@ -1,0 +1,175 @@
+{
+  "schema": "dnaforge.native-release.v1",
+  "id": "48406467342-1",
+  "controllerRunId": "48406467342",
+  "controllerSha": "2b0a7721cdfef07f78d8109ab66e47af70b921ab",
+  "attempt": "1",
+  "buildRunId": "48350636567",
+  "version": "0.10.2",
+  "applicationSourceSha": "20605a02c07d34a1253af6b23503430814f032f1",
+  "artifacts": {
+    "macos-arm64": {
+      "name": "desktop-macos-arm64-0.10.2",
+      "apiDigest": "0b2c4cfa688f0c87dfcdbee7f3d8237cc32cbc694fc09c946dcdb802b3486c98",
+      "id": 16312995302
+    },
+    "macos-x64": {
+      "name": "desktop-macos-x64-0.10.2",
+      "apiDigest": "735ab637de379a68aaaf5e7a6361ce1cb6620e63d8d99781ffadff85b31c6633",
+      "id": 16316891677
+    },
+    "windows-x64": {
+      "name": "desktop-windows-x64-0.10.2",
+      "apiDigest": "2e2a7c42517093df8b3d569b5350ca4b096f7b3d2560b45a684731eccd88f6ee",
+      "id": 16313523554
+    }
+  },
+  "payloads": [
+    {
+      "name": "DNAForge-0.10.2-arm64.dmg",
+      "sha256": "dc2cff46b6d313568b4531d5366835875a55e298f0e0f566221b665195f375fa",
+      "size": 577497061
+    },
+    {
+      "name": "DNAForge-0.10.2-arm64-mac.zip",
+      "sha256": "6e35192292418e81b7490ed89fc1757bc754a5f37a248ad3a8ba4015295c3288",
+      "size": 515796434
+    },
+    {
+      "name": "DNAForge-0.10.2-arm64-mac.zip.blockmap",
+      "sha256": "ed4964561c0139392428151cc45280b337bb8dfb4e2ded6a9349164e8d75d333",
+      "size": 537796
+    },
+    {
+      "name": "DNAForge-0.10.2.dmg",
+      "sha256": "a6b160ce734c0c6a2146c8ceca5dca31b05734e313b15b4a0392f89d6f861a33",
+      "size": 619932212
+    },
+    {
+      "name": "DNAForge-0.10.2-mac.zip",
+      "sha256": "a7f7b9aaed7280fd9ba24dfdbd7013ba3f2f9d031a0e70ab9f2a8d76040e1e1c",
+      "size": 551029479
+    },
+    {
+      "name": "DNAForge-0.10.2-mac.zip.blockmap",
+      "sha256": "dc5dd679545d39504d64403bc40232b5bbd1b5d319125470cfc7cc11c4a7f6c4",
+      "size": 573969
+    },
+    {
+      "name": "DNAForge-Setup-0.10.2.exe",
+      "sha256": "8a5d54ce965a0a80ac30c9b16461c86de545ee289529014af8d249c199ce49b3",
+      "size": 428157424
+    },
+    {
+      "name": "DNAForge-Setup-0.10.2.exe.blockmap",
+      "sha256": "162f65bfebd4caa74744591f817d6b8ed682f7d9aa69068e8cde90558e580f58",
+      "size": 444147
+    }
+  ],
+  "previous": {
+    "r2": {
+      "humic/updates/stable/arm64/latest-mac.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-0.10.1-arm64-mac.zip\n    sha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==\n    size: 515792940\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-0.10.1-arm64-mac.zip\nsha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==\nreleaseDate: 2026-12-08T19:16:03.540Z\n",
+        "etag": "\"971140b69abaf247515505c263d17695\""
+      },
+      "humic/updates/stable/x64/latest-mac.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-0.10.1-mac.zip\n    sha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==\n    size: 551026018\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-0.10.1-mac.zip\nsha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==\nreleaseDate: 2026-12-08T19:52:22.447Z\n",
+        "etag": "\"f7e4c1f654eca95e51655d17e35122e4\""
+      },
+      "humic/updates/stable/arm64/latest.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+        "etag": "\"54a3e152b9eee000e2030f190de3529c\""
+      },
+      "humic/updates/stable/x64/latest.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+        "etag": "\"54a3e152b9eee000e2030f190de3529c\""
+      },
+      "updates/stable/arm64/latest.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+        "etag": "\"54a3e152b9eee000e2030f190de3529c\""
+      },
+      "updates/stable/x64/latest.yml": {
+        "text": "version: 0.10.1\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://downloads.dnaforge.com/desktop/0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+        "etag": "\"54a3e152b9eee000e2030f190de3529c\""
+      },
+      "stable/latest.json": {
+        "text": "{\n  \"version\": \"0.10.1\",\n  \"publishedAt\": \"2026-12-08T22:25:59.217Z\",\n  \"files\": {\n    \"DNAForge-0.10.1-arm64.dmg\": {\n      \"key\": \"desktop/0.10.1/DNAForge-0.10.1-arm64.dmg\",\n      \"sha256\": \"bb559c21388c03c1bac0a839393f582424051bd90ee0b9f4c3b68ec36a8b2f98\",\n      \"size\": 576684052\n    },\n    \"DNAForge-0.10.1-x64.dmg\": {\n      \"key\": \"desktop/0.10.1/DNAForge-0.10.1.dmg\",\n      \"sha256\": \"e1099692a6009ee855b1afeab121e74c91f0a6788c7af17aa051d2134139f356\",\n      \"size\": 618403348\n    },\n    \"DNAForge-Setup-0.10.1.exe\": {\n      \"key\": \"desktop/0.10.1/DNAForge-Setup-0.10.1.exe\",\n      \"sha256\": \"f96fb12f2b5b576529f173e4d92f3b8f9d9679dab9129547d905fc349d3d0a3c\",\n      \"size\": 428152160\n    }\n  }\n}\n",
+        "etag": "\"e6ba61a1d06bdeb1c1263eb5f5f80e3b\""
+      }
+    },
+    "mirror": {
+      "humic/updates/stable/arm64/latest-mac.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-arm64-mac.zip\n    sha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==\n    size: 515792940\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-arm64-mac.zip\nsha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==\nreleaseDate: 2026-12-08T19:16:03.540Z\n",
+      "humic/updates/stable/x64/latest-mac.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-mac.zip\n    sha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==\n    size: 551026018\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-mac.zip\nsha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==\nreleaseDate: 2026-12-08T19:52:22.447Z\n",
+      "humic/updates/stable/arm64/latest.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+      "humic/updates/stable/x64/latest.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+      "updates/stable/arm64/latest.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n",
+      "updates/stable/x64/latest.yml": "version: 0.10.1\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\n    sha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\n    size: 428152160\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-Setup-0.10.1.exe\nsha512: MS5sp1m8+x+MknVcYXJkSLUmHM3WnG2FQfSoFH1mHdmeO+PMUhWDPkF+u4nvW+KiWfiatK4KctCpy58tynQu/g==\nreleaseDate: 2026-12-08T20:11:10.676Z\n"
+    }
+  },
+  "production": {
+    "r2": {
+      "humic/updates/stable/arm64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-arm64-mac.zip\n    sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\n    size: 515796434\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-arm64-mac.zip\nsha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\nreleaseDate: 2026-12-09T17:13:46.800Z\n",
+      "humic/updates/stable/x64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-mac.zip\n    sha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\n    size: 551029479\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-mac.zip\nsha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\nreleaseDate: 2026-12-09T17:57:35.423Z\n",
+      "humic/updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "humic/updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "stable/latest.json": "{\n  \"version\": \"0.10.2\",\n  \"publishedAt\": \"2026-12-09T21:31:19.109Z\",\n  \"files\": {\n    \"DNAForge-0.10.2-arm64.dmg\": {\n      \"key\": \"desktop/0.10.2/DNAForge-0.10.2-arm64.dmg\",\n      \"sha256\": \"dc2cff46b6d313568b4531d5366835875a55e298f0e0f566221b665195f375fa\",\n      \"size\": 577497061\n    },\n    \"DNAForge-0.10.2-x64.dmg\": {\n      \"key\": \"desktop/0.10.2/DNAForge-0.10.2.dmg\",\n      \"sha256\": \"a6b160ce734c0c6a2146c8ceca5dca31b05734e313b15b4a0392f89d6f861a33\",\n      \"size\": 619932212\n    },\n    \"DNAForge-Setup-0.10.2.exe\": {\n      \"key\": \"desktop/0.10.2/DNAForge-Setup-0.10.2.exe\",\n      \"sha256\": \"8a5d54ce965a0a80ac30c9b16461c86de545ee289529014af8d249c199ce49b3\",\n      \"size\": 428157424\n    }\n  }\n}\n"
+    },
+    "mirror": {
+      "humic/updates/stable/arm64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip\n    sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\n    size: 515796434\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip\nsha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\nreleaseDate: 2026-12-09T17:13:46.800Z\n",
+      "humic/updates/stable/x64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-mac.zip\n    sha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\n    size: 551029479\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-mac.zip\nsha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\nreleaseDate: 2026-12-09T17:57:35.423Z\n",
+      "humic/updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "humic/updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n",
+      "updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\n"
+    }
+  },
+  "fallback": "https://downloads.dnaforge.com",
+  "approval": {
+    "schema": "waypoint.desktop-release-approval/v1",
+    "sourceRunId": "48350636567",
+    "sourceSha": "20605a02c07d34a1253af6b23503430814f032f1",
+    "tag": "v0.10.2",
+    "candidateVersion": "0.10.2",
+    "sourceRunUrl": "https://github.com/humic-labs/dnaforge/actions/runs/48350636567",
+    "draftReleaseUrl": "https://github.com/humic-labs/dnaforge/actions/runs/48406467342#artifacts",
+    "releaseNotesMarkdown": "# DNAForge v0.10.2\n\n## Highlights\n\n- Agents connected to DNAForge can use its tools again after updating from an earlier version.\n\n## Fixed\n\n- Primer files saved by earlier versions are added to the primer registry again.\n- Restarting to install an update no longer counts as a crash or opens safe mode.\n- A project file that DNAForge declines to convert automatically is reported once per launch instead of every time the project is read.\n",
+    "releaseNotesSha256": "c7df26ccd6a273569e93d315e856d6d4df0159f3ce4ca5c6d8c205213d2c87da",
+    "artifacts": {
+      "macArm64": {
+        "name": "desktop-macos-arm64-0.10.2",
+        "apiDigest": "0b2c4cfa688f0c87dfcdbee7f3d8237cc32cbc694fc09c946dcdb802b3486c98",
+        "id": 16312995302
+      },
+      "macX64": {
+        "name": "desktop-macos-x64-0.10.2",
+        "apiDigest": "735ab637de379a68aaaf5e7a6361ce1cb6620e63d8d99781ffadff85b31c6633",
+        "id": 16316891677
+      },
+      "windowsX64": {
+        "name": "desktop-windows-x64-0.10.2",
+        "apiDigest": "2e2a7c42517093df8b3d569b5350ca4b096f7b3d2560b45a684731eccd88f6ee",
+        "id": 16313523554
+      }
+    },
+    "bindingSha256": "38b28f484e4ef093708ca1548609c0f4547e432dad03f04f0aadb8b3e16aed8f"
+  },
+  "planBinding": "2f45fb2cc3c9c4872d1a97f292783972a7dae3f7a75510137ec36cb1ffd01fad",
+  "rolloutIdSha256": "367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa",
+  "canary": {
+    "r2": {
+      "humic/updates/stable/arm64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-arm64-mac.zip\n    sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\n    size: 515796434\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-arm64-mac.zip\nsha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\nreleaseDate: 2026-12-09T17:13:46.800Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/x64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-mac.zip\n    sha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\n    size: 551029479\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-0.10.2-mac.zip\nsha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\nreleaseDate: 2026-12-09T17:57:35.423Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://downloads.dnaforge.com/desktop/0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n"
+    },
+    "mirror": {
+      "humic/updates/stable/arm64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip\n    sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\n    size: 515796434\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip\nsha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==\nreleaseDate: 2026-12-09T17:13:46.800Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/x64/latest-mac.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-mac.zip\n    sha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\n    size: 551029479\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-mac.zip\nsha512: 4K78Xe5L8MyPaCn5WA0xgVXmIDE5sKjeG8hf2iM8VU1fPmJA4EwEakXbWidu5T2TcibaKZDb0fAI58eKNTteBw==\nreleaseDate: 2026-12-09T17:57:35.423Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/arm64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n",
+      "humic/updates/stable/x64/latest.yml": "version: 0.10.2\nfiles:\n  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\n    sha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\n    size: 428157424\npath: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-Setup-0.10.2.exe\nsha512: rlb/jcrcVIaX0RWFqcbcdFOxzcfqwGhzHt45APD6Sljx65ZZIL2KNzZg6Bqzh1PeXQkGMkOAgrDTITTXOt/qNg==\nreleaseDate: 2026-12-09T17:47:58.065Z\nstagingPercentage: 0\ndnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa\n"
+    }
+  },
+  "bindingSha256": "a8c5ce5925ca7b3de0e1e16081f277d013440dd4ab78c863f31ede2b3e8948c2"
+}
