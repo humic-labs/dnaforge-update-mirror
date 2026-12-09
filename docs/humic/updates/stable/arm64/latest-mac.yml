@@ -1,10 +1,8 @@
-version: 0.10.2
+version: 0.10.1
 files:
-  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip
-    sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==
-    size: 515796434
-path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.2/DNAForge-0.10.2-arm64-mac.zip
-sha512: hxta6uByVnTkV/j1xWY4P7zrKmFWdLdF1yf4u5MMKhBn5CBxB/juckRGVmzl1U1IR5ttIQOTeu/f5Yi3gZoZAg==
-releaseDate: 2026-12-09T17:13:46.800Z
-stagingPercentage: 0
-dnaforgeCiRolloutIdSha256: 367fe96df7429b9772386b43d6de098b2ea3768c6b2b392332b2fbfab3de95aa
+  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-arm64-mac.zip
+    sha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==
+    size: 515792940
+path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-arm64-mac.zip
+sha512: eYMRqbEuc8Q0yDt9Gw9XyUblpcfxq7c+XQXF8YCr+uwFVIKNqLQHmC0GANSUwPqDirSKhsM7ODrOpgox1BlS1g==
+releaseDate: 2026-12-08T19:16:03.540Z
