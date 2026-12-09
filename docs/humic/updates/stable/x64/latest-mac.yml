@@ -1,8 +1,10 @@
-version: 0.10.0
+version: 0.10.1
 files:
-  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.0/DNAForge-0.10.0-mac.zip
-    sha512: GcZeEPhmzLj7mHzjCEr0Gdi/2oiyIwaLXQ7z54oT3/rik9+JGL5yoh/M+N5Cga8YeilvYyslTXJkk03I9HExzQ==
-    size: 551527259
-path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.0/DNAForge-0.10.0-mac.zip
-sha512: GcZeEPhmzLj7mHzjCEr0Gdi/2oiyIwaLXQ7z54oT3/rik9+JGL5yoh/M+N5Cga8YeilvYyslTXJkk03I9HExzQ==
-releaseDate: 2026-11-14T00:22:12.502Z
+  - url: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-mac.zip
+    sha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==
+    size: 551026018
+path: https://github.com/humic-labs/dnaforge-update-mirror/releases/download/v0.10.1/DNAForge-0.10.1-mac.zip
+sha512: 6Z4945akD5yg5EIMT5Kl+rbF3ZOY/FoOxujg+9bWsGiUTVnsk5eo6Dm262OmYj3lN4y3K+BrPbRPJ2sQA8pE5w==
+releaseDate: 2026-12-08T19:52:22.447Z
+stagingPercentage: 0
+dnaforgeCiRolloutIdSha256: 09da35df8664282d78d5c7f9fce17b3718596701550664402fd6b47e3d4e41d1
